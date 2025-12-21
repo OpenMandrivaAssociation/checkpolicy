@@ -8,6 +8,7 @@ License: 	GPLv2
 Group: 		Development/Other
 URL:	 	https://www.selinuxproject.org
 Source0:	https://github.com/SELinuxProject/selinux/releases/download/20190315/%{name}-%{version}.tar.gz
+BuildRequires:	make
 BuildRequires: 	byacc 
 BuildRequires: 	bison 
 BuildRequires: 	flex 
